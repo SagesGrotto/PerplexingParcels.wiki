@@ -1,8 +1,8 @@
 ### CONTENTS 
-1. [Game Overview](https://github.com/SagesGrotto/PerplexingParcels/wiki/_new#1-game-overview)
-2. [Game Features](https://github.com/SagesGrotto/PerplexingParcels/wiki/_new#2-game-features)
-3. [Game Objectives](https://github.com/SagesGrotto/PerplexingParcels/wiki/_new#3-game-objectives)
-4. [Premise](https://github.com/SagesGrotto/PerplexingParcels/wiki/_new#4-premise)
+1. [Game Overview](https://github.com/SagesGrotto/PerplexingParcels/wiki/Concept-Document#1-game-overview)
+2. [Game Features](https://github.com/SagesGrotto/PerplexingParcels/wiki/Concept-Document#2-game-features)
+3. [Game Objectives](https://github.com/SagesGrotto/PerplexingParcels/wiki/Concept-Document#3-game-objectives)
+4. [Premise](https://github.com/SagesGrotto/PerplexingParcels/wiki/Concept-Document#4-premise)
 ### 1 Game Overview
 * TITLE: Perplexing Parcels
 * PLATFORM: PC Standalone
