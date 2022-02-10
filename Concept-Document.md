@@ -19,7 +19,7 @@ Perplexing Parcels is a top-down puzzle game where the player must push a few pa
 # 3 Game Objectives
 The objective of the game is to move around the grid, pushing the boxes into the highlighted spaces. If you reach a dead end, simply restart the puzzle to reset everything to its starter position and try again. Many obstacles and large crystal stacks stand in your way of pushing the boxes into their right spots, along with the borders of the world as well. As you move on through the levels, the environment slowly gets more compact, making loading the parcels on the zones that much more difficult.
 # 4 The Premise
-Perplexing Parcels is a puzzle game featuring Emily, a down-to-earth scavenger. Sent down to the surface to search for salvageable materials by her crew, she must move any desirable items into the loading fields for her team to pick up when they fly by later. 
+Perplexing Parcels is a puzzle game featuring Emily, a down-to-earth scavenger. Geared up with her stealth cloak and her gasmask, she is the safest person in her crew who can scavenge the surface world for supplies and materials to keep their airship in the skies. In order to aid her crew in their slim chance of survival, she must move any desirable items into the designated loading fields for her crew to see and pick up when they fly by later. She has to keep moving after, though, as the sun will soon set, and there are more fields to scavenge.
 ### 4.1 Game Setting
 The game setting is between several scenes of the crystalized landscape. Several large obstacles will stand in the way of the loading zones
 ### 4.2 Player's Role
